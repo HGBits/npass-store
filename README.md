@@ -2,6 +2,7 @@
 
 Gerenciador de senhas para Linux baseado em **Bash + GPG**, com armazenamento por identidades, mapa lógico criptografado e blobs físicos com nomes opacos.
 
+>> Um novo gerenciador de senhas está em desenvolvimento, este repositório está sendo arquivado. acompanhe meu perfil para mais informações.
 ## Status
 
 **Versão:** `2.8`
